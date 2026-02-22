@@ -1,0 +1,24 @@
+package com.javaInnovations.util;
+
+import java.util.Scanner;
+
+public class InputUtil {
+  private InputUtil() {}
+
+  public static int readInteger(String message) {
+    int response = 0;
+    Scanner input = new Scanner(System.in);
+    System.out.print(message + " : ");
+    while (true) {
+      try {
+        response = input.nextInt();
+        break;
+      } catch (Exception e) {
+        System.out.println("\nPlease enter a valid integer value");
+        System.out.print(message + " : ");
+        input.nextLine(); // consume the invalid token / rest of line to avoid infinite loop
+      }
+    }
+    return response;
+  }
+}
