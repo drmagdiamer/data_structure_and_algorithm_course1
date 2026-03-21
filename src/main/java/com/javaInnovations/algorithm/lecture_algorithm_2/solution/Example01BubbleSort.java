@@ -5,8 +5,6 @@ import java.util.Arrays;
 public class Example01BubbleSort {
   public static void main(String[] args) {
     int[] data = {5, 13, 7, 1, 12, 11};
-    //        {5, 13, 7 , 1, 12, 11};
-    // {13, 12, 11, 7, 5, 1}
     for (int pass = 0; pass < data.length - 1; pass++) {
       boolean swapped = false;
       for (int i = 0; i < data.length - 1 - pass; i++) {
